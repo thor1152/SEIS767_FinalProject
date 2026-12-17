@@ -1,0 +1,6 @@
+httpx==0.28.1
+numpy==2.3.5
+onnxruntime==1.23.2
+pymupdf==1.26.7
+streamlit==1.53.0
+tokenizers==0.22.2
